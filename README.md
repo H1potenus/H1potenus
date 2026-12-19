@@ -5,7 +5,7 @@ I like taking a circuit all the way from simulation and PCB to firmware running 
 
 ---
 
-### 🔧 What I work on
+###  What I work on
 
 | Embedded | Automation | Hardware |
 |---|---|---|
