@@ -1,4 +1,4 @@
-<h1>Hi, I'm Yusuf 👋</h1>
+<h1>Hi, I'm Yusuf </h1>
 
 **Electrical & Electronics Engineering senior** focused on **embedded systems** and **industrial automation**.
 I like taking a circuit all the way from simulation and PCB to firmware running on real hardware.
@@ -16,7 +16,7 @@ I like taking a circuit all the way from simulation and PCB to firmware running 
 
 ---
 
-### 🚀 Featured projects
+###  Featured projects
 
 <table>
 <tr>
@@ -65,7 +65,7 @@ Li-ion backed LED lamp that lights on <b>mains failure</b> or in the dark: LM317
 
 ---
 
-### 🛠️ Tools
+###  Tools
 
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -81,7 +81,7 @@ Li-ion backed LED lamp that lights on <b>mains failure</b> or in the dark: LM317
 
 ---
 
-### 💻 Also built with AI
+###  Also built with AI
 
 Desktop apps built through AI-assisted development:
 [Shadow Boxing Trainer](https://github.com/H1potenus/shadow-boxing-trainer) (Electron, 3D IK animation) ·
